@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-01-12T16:50:22.629799",
+  "configuration": {
+    "num_artifacts": 200,
+    "min_size_kb": 1,
+    "max_size_kb": 5,
+    "num_retrievals": 50,
+    "max_indexing_time": 600
+  },
+  "thresholds": {
+    "indexing": {
+      "max_indexing_seconds": 600,
+      "max_queue_drain_seconds": 600
+    },
+    "retrieval": {
+      "max_p50_ms": 50,
+      "max_p95_ms": 200,
+      "max_p99_ms": 500
+    },
+    "containers": {
+      "max_restarts": 0
+    },
+    "queue": {
+      "max_final_size": 0
+    },
+    "overall": {
+      "max_time_minutes": 10
+    }
+  },
+  "results": {
+    "artifact_creation": {
+      "num_created": 200,
+      "time_seconds": 1.91
+    },
+    "job_enqueue": {
+      "num_jobs": 200,
+      "time_seconds": 0.1
+    },
+    "indexing": {
+      "queue_drain_time_seconds": 65.06181192398071,
+      "success": true
+    },
+    "retrieval": {
+      "num_retrievals": 50,
+      "latency_ms": {
+        "mean": 11.45,
+        "p50": 10.43,
+        "p95": 14.18,
+        "p99": 47.16,
+        "min": 9.15,
+        "max": 47.16
+      }
+    },
+    "queue_verification": {
+      "queue_empty": true
+    },
+    "total_time_seconds": 67.65
+  },
+  "pass": true,
+  "success": true
+}

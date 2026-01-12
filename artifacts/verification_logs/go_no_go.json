@@ -1,0 +1,15 @@
+{
+  "status": "GO",
+  "timestamp": "2026-01-12T16:45:22Z",
+  "commit_hash": "unknown",
+  "reasons": [],
+  "manifest_summary": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0,
+    "warned": 0,
+    "blocking_failed": 0,
+    "status": "GO"
+  },
+  "benchmark_pass": true
+}

@@ -1,0 +1,84 @@
+{
+  "timestamp": "2026-01-12T16:45:22Z",
+  "commit_hash": "unknown",
+  "tests": [
+    {
+      "name": "verify-e2e",
+      "status": "PASS",
+      "duration_seconds": 188,
+      "exit_code": 0,
+      "is_blocking": false
+    },
+    {
+      "name": "verify-artifacts",
+      "status": "PASS",
+      "duration_seconds": 13,
+      "exit_code": 0,
+      "is_blocking": true
+    },
+    {
+      "name": "verify-indexer",
+      "status": "PASS",
+      "duration_seconds": 29,
+      "exit_code": 0,
+      "is_blocking": true
+    },
+    {
+      "name": "verify-retrieve",
+      "status": "PASS",
+      "duration_seconds": 17,
+      "exit_code": 0,
+      "is_blocking": false
+    },
+    {
+      "name": "verify-tenant",
+      "status": "PASS",
+      "duration_seconds": 16,
+      "exit_code": 0,
+      "is_blocking": true
+    },
+    {
+      "name": "verify-policy",
+      "status": "PASS",
+      "duration_seconds": 12,
+      "exit_code": 0,
+      "is_blocking": false
+    },
+    {
+      "name": "verify-dlp",
+      "status": "PASS",
+      "duration_seconds": 0,
+      "exit_code": 0,
+      "is_blocking": false
+    },
+    {
+      "name": "verify-approvals",
+      "status": "PASS",
+      "duration_seconds": 12,
+      "exit_code": 0,
+      "is_blocking": false
+    },
+    {
+      "name": "verify-perf",
+      "status": "PASS",
+      "duration_seconds": 94,
+      "exit_code": 0,
+      "is_blocking": false
+    },
+    {
+      "name": "verify-restart",
+      "status": "PASS",
+      "duration_seconds": 338,
+      "exit_code": 0,
+      "is_blocking": true
+    }
+  ],
+  "summary": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0,
+    "warned": 0,
+    "blocking_failed": 0,
+    "status": "GO"
+  }
+}

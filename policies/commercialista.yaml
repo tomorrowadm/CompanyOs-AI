@@ -1,0 +1,10 @@
+employee_name: commercialista
+primary_model: gpt-3.5-turbo
+fallback_models:
+  - gpt-4
+  - claude-3-haiku
+allowed_tools:
+  - accounting_api
+  - tax_calculator
+  - invoice_processor
+max_context_tokens: 4096

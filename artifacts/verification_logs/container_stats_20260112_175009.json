@@ -1,0 +1,99 @@
+[
+  {
+    "timestamp": "2026-01-12T17:50:10+01:00",
+    "container": "impresapilot-artifact-service",
+    "cpu_percent": "0.15",
+    "memory": {
+      "usage": "87MiB",
+      "limit": "1.913GiB",
+      "percent": "4.44"
+    },
+    "network_io": "355kB / 371kB",
+    "block_io": "44.6MB / 483kB",
+    "pids": "6"
+  }
+,
+  {
+    "timestamp": "2026-01-12T17:50:12+01:00",
+    "container": "impresapilot-indexer-worker",
+    "cpu_percent": "0.00",
+    "memory": {
+      "usage": "26.77MiB",
+      "limit": "1.913GiB",
+      "percent": "1.37"
+    },
+    "network_io": "140kB / 5.56MB",
+    "block_io": "12.5MB / 28.7kB",
+    "pids": "1"
+  }
+,
+  {
+    "timestamp": "2026-01-12T17:50:14+01:00",
+    "container": "impresapilot-minio",
+    "cpu_percent": "0.19",
+    "memory": {
+      "usage": "101.7MiB",
+      "limit": "1.913GiB",
+      "percent": "5.19"
+    },
+    "network_io": "222kB / 171kB",
+    "block_io": "80.3MB / 659kB",
+    "pids": "8"
+  }
+,
+  {
+    "timestamp": "2026-01-12T17:50:16+01:00",
+    "container": "impresapilot-openwebui",
+    "cpu_percent": "7.42",
+    "memory": {
+      "usage": "973.5MiB",
+      "limit": "1.913GiB",
+      "percent": "49.69"
+    },
+    "network_io": "449MB / 13.4MB",
+    "block_io": "404MB / 325MB",
+    "pids": "39"
+  }
+,
+  {
+    "timestamp": "2026-01-12T17:50:18+01:00",
+    "container": "impresapilot-pipelines-gateway",
+    "cpu_percent": "0.21",
+    "memory": {
+      "usage": "49.14MiB",
+      "limit": "1.913GiB",
+      "percent": "2.51"
+    },
+    "network_io": "259kB / 416kB",
+    "block_io": "19.7MB / 209kB",
+    "pids": "5"
+  }
+,
+  {
+    "timestamp": "2026-01-12T17:50:20+01:00",
+    "container": "impresapilot-postgres",
+    "cpu_percent": "0.04",
+    "memory": {
+      "usage": "39.3MiB",
+      "limit": "1.913GiB",
+      "percent": "2.01"
+    },
+    "network_io": "6.08MB / 514kB",
+    "block_io": "33.6MB / 87.8MB",
+    "pids": "8"
+  }
+,
+  {
+    "timestamp": "2026-01-12T17:50:22+01:00",
+    "container": "impresapilot-redis",
+    "cpu_percent": "0.48",
+    "memory": {
+      "usage": "5.941MiB",
+      "limit": "1.913GiB",
+      "percent": "0.30"
+    },
+    "network_io": "18.5kB / 12.6kB",
+    "block_io": "6.85MB / 0B",
+    "pids": "6"
+  }
+]

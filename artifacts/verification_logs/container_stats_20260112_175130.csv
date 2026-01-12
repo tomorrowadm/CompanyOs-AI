@@ -1,0 +1,8 @@
+timestamp,container,cpu_percent,mem_usage,mem_limit,mem_percent,net_io,block_io,pids
+2026-01-12T17:51:31+01:00,impresapilot-artifact-service,0.44,82.97MiB,1.913GiB,4.23,2.74MB / 2.67MB,47.1MB / 483kB,6
+2026-01-12T17:51:33+01:00,impresapilot-indexer-worker,0.00,25.37MiB,1.913GiB,1.29,2MB / 65.5MB,13.4MB / 28.7kB,1
+2026-01-12T17:51:35+01:00,impresapilot-minio,0.15,128.5MiB,1.913GiB,6.56,1.55MB / 1.34MB,90.5MB / 3.53MB,8
+2026-01-12T17:51:37+01:00,impresapilot-openwebui,12.64,930MiB,1.913GiB,47.46,717MB / 21.9MB,423MB / 628MB,27
+2026-01-12T17:51:39+01:00,impresapilot-pipelines-gateway,0.19,49.43MiB,1.913GiB,2.52,414kB / 697kB,26.4MB / 209kB,5
+2026-01-12T17:51:41+01:00,impresapilot-postgres,0.04,94.18MiB,1.913GiB,4.81,66.5MB / 2.1MB,45.8MB / 385MB,9
+2026-01-12T17:51:43+01:00,impresapilot-redis,1.80,6.41MiB,1.913GiB,0.33,90.1kB / 60kB,10.8MB / 0B,6

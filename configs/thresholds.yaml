@@ -1,0 +1,26 @@
+# Performance Thresholds for Verification Gate
+# These thresholds define acceptable performance baselines
+
+# Indexing thresholds
+indexing:
+  max_indexing_seconds: 600  # 10 minutes for 200 artifacts
+  max_queue_drain_seconds: 600  # 10 minutes to drain queue
+
+# Retrieval latency thresholds (milliseconds)
+retrieval:
+  max_p50_ms: 50  # p50 should be under 50ms
+  max_p95_ms: 200  # p95 should be under 200ms
+  max_p99_ms: 500  # p99 should be under 500ms
+
+# Container health thresholds
+containers:
+  max_restarts: 0  # No container restarts allowed during benchmark
+
+# Queue thresholds
+queue:
+  max_final_size: 0  # Queue must be empty at end
+
+# Overall time limit
+overall:
+  max_time_minutes: 10  # Total benchmark should complete within 10 minutes
+

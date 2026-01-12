@@ -1,0 +1,9 @@
+employee_name: banking
+primary_model: gpt-4
+fallback_models:
+  - gpt-3.5-turbo
+allowed_tools:
+  - banking_api
+  - transaction_analyzer
+  - risk_assessment
+max_context_tokens: 4096
